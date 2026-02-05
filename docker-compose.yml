@@ -1,0 +1,9 @@
+# Run Azurite on the host. The container reaches it via host.docker.internal (see Dockerfile ENV).
+# extra_hosts makes host.docker.internal resolve on Linux; Docker Desktop adds it on Mac/Windows.
+services:
+  relay:
+    build: .
+    container_name: azure-storage-event-relay
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
