@@ -206,9 +206,6 @@ Generated*/
 # Mac desktop service store files
 .DS_Store
 
-# Directory created by rounding errors
-**/..\
-
 # JetBrains Rider / IntelliJ
 .idea/
 *.sln.iml
@@ -258,4 +255,3 @@ node_modules/
 
 # Local config
 appsettings.Development.json
-
